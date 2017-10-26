@@ -1,4 +1,4 @@
-## References
+## Editing tools
 
 #### Syntax
 
@@ -21,3 +21,10 @@ https://pages.github.com
 Videos for landing pages
 http://coverr.co/
 https://videos.pexels.com
+
+## Publishing
+
+The book is hosted using GitHub pages on the `gh-pages` branch of this repo.
+https://mycaule.github.io/book-project/
+
+I would like to setup the workflow in the `build.sh` script on the root of `master` to publish on `gh-pages` automatically.

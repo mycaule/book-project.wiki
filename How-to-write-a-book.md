@@ -2,8 +2,8 @@
 
 #### Syntax
 
-[AsciiDoc Syntax Quick Reference](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/)
-[Asciidoctor User Manual](http://asciidoctor.org/docs/user-manual/)
+- [AsciiDoc Syntax Quick Reference](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/)
+- [Asciidoctor User Manual](http://asciidoctor.org/docs/user-manual/)
 
 #### About editing
 http://www.aristeia.com/authorAdvice.html

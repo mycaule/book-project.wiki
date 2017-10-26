@@ -1,4 +1,4 @@
-## Editing tools
+## Editing
 
 #### Syntax
 
